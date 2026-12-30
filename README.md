@@ -61,5 +61,8 @@ TODO:
 
 ## Circuit
 The Kicad project for the circuit design is available under the [/circuit](https://github.com/TemuWolverine/ClockMcClockington/tree/main/circuit) folder
+
+ECAD Forge · [Clock schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FTemuWolverine%2FClockMcClockington%2Fblob%2Fmain%2Fcircuit%2FClock.kicad_sch&view=schematic) · [Clock PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FTemuWolverine%2FClockMcClockington%2Fblob%2Fmain%2Fcircuit%2FClock.kicad_pcb&view=pcb)
+
 <img width="1521" height="554" alt="image" src="https://github.com/user-attachments/assets/2ca5430a-0554-4252-a7c4-acba82484d5b" />
 
